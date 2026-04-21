@@ -1,0 +1,6 @@
+@LolScout_HostAddress = http://localhost:5283
+
+GET {{LolScout_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
